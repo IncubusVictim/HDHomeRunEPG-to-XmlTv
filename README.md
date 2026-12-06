@@ -170,4 +170,10 @@ You can run this project using Docker. Here are the steps:
 
 # Other Recommendations
 
-A kind individual [@thekoma](https://github.com/thekoma/HDHomeRunEPG-to-XmlTv) has developed an API service that fetches and caches EPG from HDHomeRun devices the serves the data as an XMLTV output.
+## HDHomeRunEPG API Service
+
+A kind individual [@thekoma](https://github.com/thekoma/HDHomeRunEPG-to-XmlTv) has developed an API service that fetches and caches EPG from HDHomeRun devices the serves the data as an XMLTV output. Check it out.
+
+## OneGuide
+
+Another kind indivudual [@ferrellsl](https://github.com/ferrellsl/OneGuide) has developed an app that combines two EPG sources, primarily Gracenote EPG and the HDHomeRun EPG. Check it out.
